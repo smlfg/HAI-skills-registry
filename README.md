@@ -100,6 +100,7 @@ Buckets: [Engineering](./skills/engineering/README.md), [Orchestration](./skills
 | [`podcast`](./skills/learning/podcast/SKILL.md) | Produce an audio podcast from source material (doc, text, link, topic) via Google NotebookLM's MCP server. |
 | [`pdf-to-md`](./skills/learning/pdf-to-md/SKILL.md) | Convert PDFs (lecture slides, scripts, books) into clean Markdown/text an agent can read and search, with automatic fallback to Tesseract OCR for scanned PDFs. |
 | [`visual-explainer`](./skills/learning/visual-explainer/SKILL.md) | Generate self-contained HTML explainers with SVG diagrams and interactive step-by-step animations for algorithms, data structures, systems or concepts. |
+| [`voice-reading-partner`](./skills/learning/voice-reading-partner/SKILL.md) | Read a physical non-fiction book together with a voice agent. The learner skims and calls out keywords; the agent explains each one briefly with a small example, corrects wrong summaries, slows down on overload, and ends with a finished recall quiz and learner-dictated flashcards. |
 
 ### Productivity
 
