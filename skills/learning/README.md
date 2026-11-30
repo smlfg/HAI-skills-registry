@@ -8,3 +8,4 @@ Skills for turning course material into active practice: drills, study media, ex
 - **[podcast](./podcast/SKILL.md)**: Produce an audio podcast from source material (doc, text, link, topic) via Google NotebookLM's MCP server.
 - **[pdf-to-md](./pdf-to-md/SKILL.md)**: Convert PDFs (lecture slides, scripts, books) into clean Markdown/text an agent can read and search, with automatic fallback to Tesseract OCR for scanned PDFs.
 - **[visual-explainer](./visual-explainer/SKILL.md)**: Generate self-contained HTML explainers with SVG diagrams and interactive step-by-step animations for algorithms, data structures, systems or concepts.
+- **[voice-reading-partner](./voice-reading-partner/SKILL.md)**: Read a physical non-fiction book together with a voice agent: keyword-driven explanations with small examples, correction of wrong summaries, overload stops, and a finished recall quiz with learner-dictated flashcards.
