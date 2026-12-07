@@ -101,6 +101,7 @@ Buckets: [Engineering](./skills/engineering/README.md), [Orchestration](./skills
 | [`pdf-to-md`](./skills/learning/pdf-to-md/SKILL.md) | Convert PDFs (lecture slides, scripts, books) into clean Markdown/text an agent can read and search, with automatic fallback to Tesseract OCR for scanned PDFs. |
 | [`visual-explainer`](./skills/learning/visual-explainer/SKILL.md) | Generate self-contained HTML explainers with SVG diagrams and interactive step-by-step animations for algorithms, data structures, systems or concepts. |
 | [`socratic-voice-tutor`](./skills/learning/socratic-voice-tutor/SKILL.md) | Voice tutor that walks a learner through a coding notebook or exercise sheet without thinking for them, with a dedicated protocol for "I don't know" so avoidance never becomes a free answer. |
+| [`socratic-git-voice-tutor`](./skills/learning/socratic-git-voice-tutor/SKILL.md) | Learn Git by voice in a real repository: inspect actual state, build mental models, predict changes, make evidence-based decisions, and verify safe integration and deployment. |
 
 ### Productivity
 
